@@ -1,6 +1,6 @@
 # christopherianhilton.com
 
-Personal website of Christopher Hilton, jazz bassist and composer from Nassau, The Bahamas.
+Personal website of Christopher Hilton, jazz bassist and composer from Nassau, Bahamas.
 
 Plain HTML and CSS, no build step, hosted on GitHub Pages at [christopherianhilton.com](https://christopherianhilton.com).
 
