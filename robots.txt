@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://christopherianhilton.com/sitemap.txt
