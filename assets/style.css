@@ -155,4 +155,14 @@ figcaption { font-size: 0.85rem; color: var(--soft); margin-top: 0.6rem; }
   .facts dd { margin-bottom: 0.7rem; }
   .site-foot .wrap { grid-template-columns: 1fr; }
 }
-.ledger li:has(.pillar){grid-template-columns:12rem minmax(0,1fr) 9rem} .ledger .pillar{grid-column:3;grid-row:1;width:9rem;aspect-ratio:4/5;object-fit:cover} @media (max-width:760px){.ledger li:has(.pillar){grid-template-columns:1fr}.ledger .pillar{grid-column:auto;grid-row:auto;width:100%;max-width:16rem;margin-top:0.6rem}} .split .portrait{margin:0}.split .portrait img{aspect-ratio:4/5;object-fit:cover;max-width:26rem} .photo-grid{list-style:none;padding:0;margin:1rem 0 0;display:grid;grid-template-columns:repeat(auto-fit,minmax(13rem,1fr));gap:1.25rem;max-width:52rem} .photo-grid figure{margin:0}.photo-grid img{width:100%;aspect-ratio:4/5;object-fit:cover} .ledger li:has(.pillar) div p+p{margin-top:.6em} @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+.ledger li:has(.pillar){grid-template-columns:12rem minmax(0,1fr) 9rem} .ledger .pillar{grid-column:3;grid-row:1;width:9rem;aspect-ratio:4/5;object-fit:cover} @media (max-width:760px){.ledger li:has(.pillar){grid-template-columns:1fr}.ledger .pillar{grid-column:auto;grid-row:auto;width:100%;max-width:16rem;margin-top:0.6rem}} .split .portrait{margin:0}.split .portrait img{aspect-ratio:4/5;object-fit:cover;max-width:26rem} .photo-grid{list-style:none;padding:0;margin:1rem 0 0;display:grid;grid-template-columns:repeat(auto-fit,minmax(13rem,1fr));gap:1.25rem;max-width:52rem} .photo-grid figure{margin:0}.photo-grid img{width:100%;aspect-ratio:4/5;object-fit:cover} .ledger li:has(.pillar) div p+p{margin-top:.6em} @media (max-width: 640px) {
+  .dates thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+  .dates, .dates tbody, .dates tr, .dates td { display: block; width: auto; }
+  .dates tr { padding: 1rem 0; border-bottom: 1px solid var(--rule); }
+  .dates td { border: 0; padding: 0; }
+  .dates td:first-child { width: auto; white-space: normal; font-size: 0.88rem; color: var(--soft); margin-bottom: 0.3rem; }
+  .dates td:nth-child(2) { font-size: 1.05rem; line-height: 1.45; }
+  .dates td:nth-child(3) { font-size: 0.95rem; color: var(--soft); margin-top: 0.25rem; }
+  .dates .past td { color: var(--soft); }
+}
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
